@@ -1,0 +1,22 @@
+{
+  "title": "How a coffee bean travels from Vietnam's Central Highlands to a cup in Seattle",
+  "theme": "ink",
+  "accent": "#ff5a36",
+  "start": {"center": [106, 15], "zoom": 2},
+  "scenes": [
+    {"type": "title", "text": "From bean to cup", "subtitle": "Vietnam's Central Highlands to Seattle", "duration": 2.6},
+    {"type": "fly", "to": [106, 15], "zoom": 11, "duration": 2.2},
+    {"type": "highlight", "countries": ["VNM"], "color": "#2a9d8f", "label": "Vietnam", "labelAt": [104.2, 21.6], "duration": 0.8},
+    {"type": "caption", "text": "Vietnam is the world's **No. 2** coffee grower, after Brazil", "duration": 2.4},
+    {"type": "fly", "to": [107.4, 12.2], "zoom": 26, "duration": 1.6},
+    {"type": "pin", "at": [108.04, 12.67], "label": "Buon Ma Thuot", "duration": 0.6},
+    {"type": "caption", "text": "Most of it is **robusta**, grown in the Central Highlands", "duration": 2.2, "parallel": true},
+    {"type": "route", "from": [108.04, 12.67], "to": [106.7, 10.78], "style": "arc", "bend": -0.35, "label": "to the port", "duration": 1.6},
+    {"type": "pin", "at": [106.7, 10.78], "label": "Ho Chi Minh City", "duration": 0.6},
+    {"type": "fly", "to": [175, 35], "zoom": 2.4, "duration": 2.4},
+    {"type": "caption", "text": "Then **across the Pacific** by container ship", "duration": 2.4, "parallel": true},
+    {"type": "route", "from": [106.7, 10.78], "to": [-122.33, 47.61], "style": "geodesic", "duration": 2.2},
+    {"type": "pin", "at": [-122.33, 47.61], "label": "Seattle", "duration": 0.8},
+    {"type": "stat", "value": "11,900 km", "caption": "Straight-line distance, Ho Chi Minh City to Seattle. Ships sail farther.", "duration": 2.8}
+  ]
+}

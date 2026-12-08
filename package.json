@@ -1,0 +1,16 @@
+{
+  "name": "mapreel",
+  "version": "0.1.0",
+  "description": "Animated map explainers from a JSON file. No video editor, no AI video credits.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "mapreel": "render.mjs" },
+  "scripts": {
+    "check": "for f in examples/*.json; do node render.mjs $f --check || exit 1; done",
+    "preview": "node preview.mjs examples/coffee-journey.json"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

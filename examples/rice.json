@@ -1,0 +1,19 @@
+{
+  "title": "Where the world's rice grows",
+  "theme": "paper",
+  "accent": "#d62828",
+  "start": {"center": [95, 20], "zoom": 1.8},
+  "scenes": [
+    {"type": "title", "text": "Where the world's rice grows", "subtitle": "a 20-second map explainer", "duration": 2.6},
+    {"type": "fly", "to": [96, 22], "zoom": 2.4, "duration": 2.0},
+    {"type": "caption", "text": "About **90%** of the world's rice is grown in Asia", "duration": 2.4},
+    {"type": "highlight", "countries": ["CHN"], "label": "China", "duration": 0.8},
+    {"type": "highlight", "countries": ["IND"], "label": "India", "color": "#d62828", "duration": 0.8},
+    {"type": "stat", "value": "Over half", "caption": "of the world's rice comes from just two countries: China and India", "duration": 2.8},
+    {"type": "highlight", "countries": ["BGD", "IDN", "VNM", "THA"], "color": "#2a9d8f", "duration": 1.0},
+    {"type": "caption", "text": "Bangladesh, Indonesia, Vietnam and Thailand are also **top growers**", "duration": 2.6, "parallel": true},
+    {"type": "fly", "to": [105.8, 11.5], "zoom": 16, "duration": 2.2},
+    {"type": "pin", "at": [105.78, 10.03], "label": "Mekong Delta", "duration": 0.6},
+    {"type": "caption", "text": "Vietnam's Mekong Delta grows about **half** of the country's rice", "duration": 2.8, "parallel": true}
+  ]
+}
